@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/McpDemo/.vs
+/McpDemo/McpDemo.Api/obj
+/McpDemo/McpDemo.Api/bin/Debug/net10.0
